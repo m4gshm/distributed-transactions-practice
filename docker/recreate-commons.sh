@@ -1,6 +1,7 @@
 #!/usr/bin/env sh
 
+set -e
 
-docker-compose -f ./docker-compose-commons.yaml down
-docker volume rm -f distributed-transactions-practice_db-data
-docker-compose -f ./docker-compose-commons.yaml up -d
+podman compose -f ./docker-compose-commons.yaml down
+podman volume rm -f distributed-transactions-practice_db-data
+podman compose -f ./docker-compose-commons.yaml up -d
