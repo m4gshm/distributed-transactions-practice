@@ -17,5 +17,8 @@ dependencies {
 
     implementation("org.jooq:jooq")
     implementation("org.jooq:jooq-postgres-extensions")
-}
 
+    testImplementation("org.springframework.boot:spring-boot-starter-test")
+    testImplementation("org.testcontainers:junit-jupiter")
+    testImplementation("org.testcontainers:postgresql")
+}
