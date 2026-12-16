@@ -17,5 +17,8 @@ dependencies {
 
     implementation("org.jooq:jooq")
     implementation("org.jooq:jooq-postgres-extensions")
+
+    testImplementation("org.testcontainers:testcontainers")
+    testImplementation("org.testcontainers:postgresql")
 }
 
