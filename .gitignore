@@ -18,3 +18,4 @@ golang/docker/cmd/
 *.prof
 *.pprof
 k6/flamegraph-java.html
+.docmancer
