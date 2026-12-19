@@ -17,5 +17,10 @@ dependencies {
 
     implementation("org.jooq:jooq")
     implementation("org.jooq:jooq-postgres-extensions")
+
+    // integration tests: real PostgreSQL via testcontainers (podman), no mocks
+    testImplementation("org.springframework.boot:spring-boot-starter-test")
+    testImplementation("org.testcontainers:postgresql")
+    testImplementation("org.testcontainers:junit-jupiter")
 }
 
